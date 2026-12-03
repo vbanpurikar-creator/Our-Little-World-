@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9e8">
+  <title>Our Little World</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Password gate: original website content below is unchanged. -->
+  <section class="password-gate" id="passwordGate" aria-labelledby="gateTitle">
+    <form class="password-panel" id="passwordForm">
+      <p class="gate-eyebrow">A LITTLE WORLD, JUST FOR YOU</p>
+      <div class="gate-heart" aria-hidden="true">♡</div>
+      <h1 id="gateTitle">A little surprise <em>awaits</em></h1>
+      <p class="gate-copy">This place is meant for someone special. Enter the password to step inside.</p>
+      <label class="visually-hidden" for="sitePassword">Password</label>
+      <input id="sitePassword" name="password" type="password" placeholder="Enter the password" autocomplete="off" required>
+      <button type="submit">Unlock our little world <span>♡</span></button>
+      <p class="gate-error" id="passwordError" role="alert" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <div id="siteContent" class="site-content" inert aria-hidden="true">
+  <div class="petals" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">Our Little World <span>♡</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation">☰</button>
+    <nav class="nav" id="navigation">
+      <a href="#letter">Our letter</a><a href="#open-when">Open when</a><a href="#reasons">20 reasons</a>
+      <a href="#hug">A hug</a><a href="#songs">Our songs</a><a href="#memories">Memories</a><a href="#countdown">Countdown</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Original home content; preserve copy. -->
+    <section class="hero section" id="home">
+      <div class="hero-stamp">A little place made with love</div>
+      <div class="hero-content">
+        <p class="eyebrow">JUST YOU, ME & OUR MEMORIES</p>
+        <h1>Our Little <em>World</em></h1>
+        <p class="hero-to">For my Shamuu, my Bala, my favourite person.</p>
+        <div class="envelope-wrap">
+          <div class="envelope" aria-hidden="true"><div class="envelope-flap"></div><div class="envelope-heart">♡</div></div>
+        </div>
+        <div class="welcome-card">
+          <p>Hii shamuu, this is something I planned for you. I hope you like it. Welcome to our little world. A world with just the two of us. A memory of us of last 2 years and many more. I hope you enjoy each and every part of this.</p>
+          <span class="signature">With lots of love, Varu ♡</span>
+        </div>
+        <a class="scroll-cue" href="#letter">A little more of us <span>↓</span></a>
+      </div>
+      <span class="doodle doodle-one">✿</span><span class="doodle doodle-two">♡</span><span class="doodle doodle-three">✧</span>
+    </section>
+
+    <!-- Original letter content; preserve copy. -->
+    <section class="section letter-section" id="letter">
+      <div class="section-heading"><p class="eyebrow">A LETTER FROM ME TO YOU</p><h2>Happy 2 years <em>and counting</em></h2><p class="subheading">A few words from your favourite troublemaker.</p></div>
+      <article class="paper letter-paper">
+        <div class="paper-top">25 November · Two years together</div>
+        <p>Happy 2 years and counting to us balaaaaa!! Writing this letter makes me feel very special and happy that we reached this milestone against all odds. I am so proud of us and especially YOU. You have been the best girlfriend in the whole wide world. You are everything that I honestly I have never imagined I would get. You came to my life one day randomly and ever since that day my life has not been the same.</p>
+        <p>I have grown, I have learnt many things, all thanks to you. You are the most special person for me bala, you are the most thoughtful, most mature, most beautiful person I have ever seen and known. You complete me shamu.</p>
+        <p>i really miss you alot. Not a single day goes by jyat mala tujha vichar yet nahi not even day even couple of hours as well. I wish us the best time going forward in our life and for our future.</p>
+        <p class="letter-end">Lots of Love shamuuuuu!!!!!!!!!</p>
+        <div class="paper-heart">♡</div>
+      </article>
+    </section>
+
+    <!-- Original open-when content; preserve copy. -->
+    <section class="section open-section" id="open-when">
+      <div class="section-heading"><p class="eyebrow">LITTLE NOTES FOR DIFFERENT DAYS</p><h2>Open when, <em>my love</em></h2><p class="subheading">Pick the letter you need right now.</p></div>
+      <div class="letter-grid">
+        <article class="open-card"><div class="card-number">01</div><div class="letter-icon">💌</div><h3>Open when you miss me</h3><button class="text-button" onclick="toggleLetter(this)" aria-expanded="false">Open your letter <span>↗</span></button>
+          <div class="letter-content">
+            <p>Ik you are missing me rn shamuu. First of all a big big and warm hug from my side. ik you miss me rn tbh even I miss you alot rn. I miss your touch, I miss your eye rolls hehe, I miss being next to you, I miss cuddling with you, I miss cooking with you, I miss playing games with you, literally everything. I miss you alot.</p>
+            <p>I remember our last core memory when we last met and played badminton. Man you have no idea how much i fell for u even on that day. I saw the child in you who loves playing, running around and giggling. Honestly that was one of the best days of my life. I really love that day alot. cheers to more dates like these.</p>
+            <p>just know shama this distance and busy schedule will never change how i feel about you and how you make me feel. You are the best shamuu. I love youu so soo muchh!!</p>
+          </div>
+        </article>
+        <article class="open-card"><div class="card-number">02</div><div class="letter-icon">🌷</div><h3>Open when you're having a bad day</h3><button class="text-button" onclick="toggleLetter(this)" aria-expanded="false">Open your letter <span>↗</span></button>
+          <div class="letter-content">
+            <p>Helloo my favorite person. I get it you are having a bad day, if you dont mind do one thing for me open your youtube music and listen to dilruba dilnasheen and imagine us dancing together. i feel like its our new our song. When this song plays you come into my mind automatically.</p>
+            <p>Its okay that you are having a bad day bala. just know varu is always by your side okayyy. always by your side and always proud of you. You are the strongest women Ik and its okay to feel vulnerable I am here for that balaa.</p>
+            <p>Its okay if everything feel overwhelmed or there is just too much to do. Ik you will figure everything out eventually cause comeon we all know it you are super smart babydoll. I am always next to you. Lots of love varu...</p>
+          </div>
+        </article>
+        <article class="open-card"><div class="card-number">03</div><div class="letter-icon">🧸</div><h3>Open when you're angry with me</h3><button class="text-button" onclick="toggleLetter(this)" aria-expanded="false">Open your letter <span>↗</span></button>
+          <div class="letter-content">
+            <p>Helloo my queen</p>
+            <p>Well, I guess I have managed to annoy my favourite person. First of all, I am sorry if I have said something, done something or made you feel a way that you didn't deserve. I might not always get things right, and sometimes I might not even realise that I've upset you, but that doesnt mean your feelings arent important to me.</p>
+            <p>I dont want you to feel like you have to hide your anger or pretend everything is okay just because you love me. You can be upset with me, you can tell me when I've messed up, and you can take your time. I want you to feel comfortable being yourself with me, even on the days when Im the reason you are annoyed.</p>
+            <p>But here is one thing I want you to remember, even when we are arguing, I am still the same guy who wants to tell you about his day, hear about yours, make you laugh over the silliest things and annoy you with unnecessary kisses.</p>
+            <p>I dont want us to compete over who is right. I want us to understand each other. I would rather have an honest conversation, apologise when I am wrong and work things out together than let something small become something big.</p>
+            <p>And lastly, I know you are probably still angry while reading this, but can I just say that you're really cute Even when you are mad at me. Although I would very much prefer the version of you that's smiling at me. hehe</p>
+            <p>I love you, even on the difficult days, even during the arguments, and especially when things aren't perfect.</p>
+            <p>Now, whenever you are ready, come here. I owe you a hug. A very long one.</p>
+            <p class="letter-end">Your favourite troublemaker, Varu</p>
+          </div>
+        </article>
+        <article class="open-card"><div class="card-number">04</div><div class="letter-icon">✨</div><h3>Open when you're overthinking or doubting yourself</h3><button class="text-button" onclick="toggleLetter(this)" aria-expanded="false">Open your letter <span>↗</span></button>
+          <div class="letter-content">
+            <p>Hii shamdhamu ik there must be alot going through your mind rn. There must be alot of thoughts flooding on in your head. just know shamu you are enough, dont pressurize yourself, tbh you are doing a great job and ik it feels like there are many hiccups coming.</p>
+            <p>I wish i could give you hugs everytime you get this feeling. my heart is situated with yours, dont ever forget that shamuu. I love your perfections, imperfections, everything shamu literally everything.</p>
+            <p>uk once I said ki I wish you could see yourself from my eyes, i really meant that line. From my eyes you are my perfect little girl, you will always be bala. Ik you must be doubting yourslef and its okay, I will never ever dount your capabilities.</p>
+            <p>Youre doing a great job shamu and your favorite fan will always be by your side (me me me me me!!!!!). I love youuu Princess Mwaaaaahhhhhhhhh!!!!!</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Original reasons content; preserve copy. -->
+    <section class="section reasons-section" id="reasons">
+      <div class="section-heading"><p class="eyebrow">I COULD KEEP GOING</p><h2>20 reasons <em>why I love you</em></h2><p class="subheading">And somehow, even 20 isn't enough.</p></div>
+      <div class="reasons-grid">
+        <article class="reason"><span>01</span><h3>Your smile</h3><p>its the most beautiful thing in this world. Your smile makes me smile shamu.</p></article>
+        <article class="reason"><span>02</span><h3>Your laugh</h3><p>I love how you giggle and laugh its soo cutee yaar i fall in love with your laugh everytime I hear it.</p></article>
+        <article class="reason"><span>03</span><h3>The way you care about everyone</h3><p>its the best quality about yourself you think about evryone youre the most thoughtfull person i have ever seen.</p></article>
+        <article class="reason"><span>04</span><h3>Your eyes</h3><p>OMGGGGGGG your eyes is my most fav thing about youu!!!!</p></article>
+        <article class="reason"><span>05</span><h3>The way you understand me</h3><p>Ik many times I say you dont understand me , but there has been many times you have understood me and sorry I couldnt show appreciation for that. I really appreciate you understanding me bala.</p></article>
+        <article class="reason"><span>06</span><h3>Your silly side</h3><p>I love the childish, goofy version of you that not everyone gets to see.</p></article>
+        <article class="reason"><span>07</span><h3>The way you make ordinary moments special</h3><p>even doing absolutely nothing feels special when I'm doing it with you. Every momet feels special with you</p></article>
+        <article class="reason"><span>08</span><h3>Your hugs</h3><p>you are the best hugger and my favorite person to hug. All I need is your hug.</p></article>
+        <article class="reason"><span>09</span><h3>Your voice</h3><p>I dont think you realise how much I love hearing you talk, even when you're telling me the most random things.</p></article>
+        <article class="reason"><span>10</span><h3>Your imperfections</h3><p>Because I really dont want some imaginary perfect person. I want you, exactly as you are. I love the way you are.</p></article>
+        <article class="reason"><span>11</span><h3>The way you get excited</h3><p>Seeing you happy about something, no matter how small, makes me happy too. your excitement makes me excited.</p></article>
+        <article class="reason"><span>12</span><h3>Our conversations</h3><p>From serious late night talks to the most ridiculous discussions, I love all of them all.</p></article>
+        <article class="reason"><span>13</span><h3>Your honesty in conversations</h3><p>How you do not feel afraid of having conversation about the most uncomfortable topic as well which is very necessary which is one of the most impressive quality of yours.</p></article>
+        <article class="reason"><span>14</span><h3>The comfort you give me</h3><p>With you I dont always need to find the right words. Sometimes just having you around is enough and thats just enough for me.</p></article>
+        <article class="reason"><span>15</span><h3>Your random affection</h3><p>Those unexpected kisses, hugs and little gestures that make me feel special.</p></article>
+        <article class="reason"><span>16</span><h3>The way you challenge me</h3><p>You make me want to grow, learn and become a better person.</p></article>
+        <article class="reason"><span>17</span><h3>How you wiggle when you eat good food</h3><p>its soo cuteeeeeee.</p></article>
+        <article class="reason"><span>18</span><h3>Your cooking skills</h3><p>you can cook literally any dish and it always turns out well thats really impressive.</p></article>
+        <article class="reason"><span>19</span><h3>Your cheekbones and neckline</h3><p>damn they are really hot .</p></article>
+        <article class="reason"><span>20</span><h3>The feeling of being loved by you</h3><p>It's something I never want to take for granted. Being loved by you is the best thing in this world shama.</p></article>
+      </div>
+    </section>
+
+    <!-- Original hug content; preserve copy. -->
+    <section class="section hug-section" id="hug">
+      <div class="section-heading"><p class="eyebrow">A LITTLE SOMETHING FOR WHEN I'M NOT THERE</p><h2>Sending you a <em>big hug</em></h2><p class="subheading">Two little penguins, one very big cuddle.</p></div>
+      <div class="penguin-scene" aria-label="Two animated penguins move together and hug">
+        <div class="penguin penguin-left"><div class="p-head"></div><div class="p-body"><div class="p-belly"></div><div class="p-eye"></div><div class="p-beak"></div><div class="p-wing"></div></div><div class="p-feet"></div></div>
+        <div class="penguin penguin-right"><div class="p-head"></div><div class="p-body"><div class="p-belly"></div><div class="p-eye"></div><div class="p-beak"></div><div class="p-wing"></div></div><div class="p-feet"></div></div>
+        <span class="hug-heart h1">♡</span><span class="hug-heart h2">♥</span><span class="hug-heart h3">♡</span>
+      </div>
+      <p class="hug-caption">Consider yourself hugged by Varu. Hold it for as long as you need. ♡</p>
+      <button class="primary-button" id="hugButton" onclick="sendHug()">Send me another hug ♡</button>
+      <p class="hug-feedback" id="hugFeedback" aria-live="polite"></p>
+    </section>
+
+    <!-- Original songs content; preserve copy. -->
+    <section class="section songs-section" id="songs">
+      <div class="section-heading"><p class="eyebrow">PRESS PLAY & THINK OF US</p><h2>Our <em>songs</em></h2><p class="subheading">Four songs, and a little piece of us in each one.</p></div>
+      <div class="song-list">
+        <a class="song" href="https://www.youtube.com/watch?v=-tbgigaf0hM" target="_blank" rel="noopener"><span class="song-index">01</span><span class="song-note">♫</span><span class="song-info"><strong>Inaam</strong><small>Jasleen Royal</small></span><span class="play">Play on YouTube ↗</span></a>
+        <a class="song" href="https://www.youtube.com/watch?v=fw31zV1Pxbk" target="_blank" rel="noopener"><span class="song-index">02</span><span class="song-note">♫</span><span class="song-info"><strong>Mann Ki Lagan</strong><small>Rahat Fateh Ali Khan</small></span><span class="play">Play on YouTube ↗</span></a>
+        <a class="song" href="https://www.youtube.com/watch?v=HlrIolIauDU" target="_blank" rel="noopener"><span class="song-index">03</span><span class="song-note">♫</span><span class="song-info"><strong>Kaafi Hai Na</strong><small>Garvit - Priyansh</small></span><span class="play">Play on YouTube ↗</span></a>
+        <a class="song" href="https://www.youtube.com/watch?v=fMp_QUlbemU" target="_blank" rel="noopener"><span class="song-index">04</span><span class="song-note">♫</span><span class="song-info"><strong>First Born Daughter</strong><small>Max McNown</small></span><span class="play">Play on YouTube ↗</span></a>
+      </div>
+      <p class="tiny-note">The songs open on YouTube in a new tab.</p>
+    </section>
+
+    <!-- Original memories content; preserve copy. -->
+    <section class="section memories-section" id="memories">
+      <div class="section-heading"><p class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</p><h2>Our <em>memories</em></h2><p class="subheading">A few moments to keep close, with room for many more.</p></div>
+      <!-- Supplied photographs retain their original filenames. -->
+      <div class="memory-grid">
+        <figure class="memory photo-only"><img src="photos/WhatsApp Image 2026-12-03 at 2.31.22 AM (1).webp" alt="Mirror selfie in a clothing store" width="1200" height="1600" loading="lazy" decoding="async"></figure>
+        <figure class="memory photo-only"><img src="photos/WhatsApp Image 2026-12-03 at 2.31.22 AM.webp" alt="Playful close-up together" width="1600" height="900" loading="lazy" decoding="async"></figure>
+        <figure class="memory photo-only"><img src="photos/WhatsApp Image 2026-12-03 at 2.31.23 AM (1).webp" alt="Embrace overlooking the evening skyline" width="1066" height="1600" loading="lazy" decoding="async"></figure>
+        <figure class="memory photo-only"><img src="photos/WhatsApp Image 2026-12-03 at 2.31.23 AM.webp" alt="Close-up selfie together" width="1600" height="900" loading="lazy" decoding="async"></figure>
+        <figure class="memory photo-only"><img src="photos/WhatsApp Image 2026-12-03 at 2.32.45 AM.webp" alt="Black and white portrait together" width="676" height="882" loading="lazy" decoding="async"></figure>
+        <figure class="memory photo-only"><img src="photos/WhatsApp Image 2026-12-03 at 2.42.54 AM.webp" alt="Evening selfie together" width="1600" height="900" loading="lazy" decoding="async"></figure>
+      </div>
+    </section>
+
+    <!-- Original countdown content; preserve copy. -->
+    <section class="section countdown-section" id="countdown">
+      <div class="countdown-card">
+        <p class="eyebrow">OUR DAY, EVERY YEAR</p><h2>25 November <em>♡</em></h2>
+        <p class="subheading">The day our little world began.</p>
+        <div class="timer" aria-live="off"><div><strong id="days">--</strong><span>Days</span></div><div><strong id="hours">--</strong><span>Hours</span></div><div><strong id="minutes">--</strong><span>Minutes</span></div><div><strong id="seconds">--</strong><span>Seconds</span></div></div>
+        <p class="countdown-note" id="countdownNote">Counting down to our next 25 November.</p>
+      </div>
+    </section>
+
+    <footer class="footer"><div class="footer-heart">♡</div><p>Here's to us, to all that we've been, and everything still waiting for us.</p><h2>Lots of love, <em>Varu</em></h2><small>Our Little World · Just the two of us</small></footer>
+  </main>
+  <script src="script.js"></script>
+  </div>
+</body>
+</html>

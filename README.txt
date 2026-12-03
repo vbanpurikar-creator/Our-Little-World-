@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep styles.css, script.js and photos/ alongside it. No installation required. YouTube links require internet. To add photos, copy a figure in the memory-grid and update its image path. This static website has no access protection; use private hosting with authentication before publishing personal photos.
